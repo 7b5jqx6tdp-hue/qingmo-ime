@@ -1,0 +1,202 @@
+{
+  "source_repository": "https://github.com/gaboolic/rime-shuangpin-fuzhuma",
+  "source_commit": "c7c6de782c14c27541f7a8ce12be900f1f046f43",
+  "converter": "tools/qingmo/import-moqi.py v1",
+  "source_column_zero_based": 1,
+  "unique_characters": 40586,
+  "code_pairs": 40623,
+  "decomposition_pairs": 40586,
+  "skipped_codes": [
+    {
+      "char": "斤",
+      "code": "iT",
+      "source": "cn_dicts/8105.dict.yaml"
+    }
+  ],
+  "codes_without_decomposition": [
+    {
+      "char": "丏",
+      "code": "vl"
+    },
+    {
+      "char": "丐",
+      "code": "vl"
+    },
+    {
+      "char": "丰",
+      "code": "af"
+    },
+    {
+      "char": "丰",
+      "code": "al"
+    },
+    {
+      "char": "串",
+      "code": "vv"
+    },
+    {
+      "char": "乃",
+      "code": "vp"
+    },
+    {
+      "char": "云",
+      "code": "es"
+    },
+    {
+      "char": "井",
+      "code": "el"
+    },
+    {
+      "char": "伊",
+      "code": "rp"
+    },
+    {
+      "char": "克",
+      "code": "ge"
+    },
+    {
+      "char": "凹",
+      "code": "ka"
+    },
+    {
+      "char": "剑",
+      "code": "rd"
+    },
+    {
+      "char": "剪",
+      "code": "db"
+    },
+    {
+      "char": "尸",
+      "code": "vp"
+    },
+    {
+      "char": "巷",
+      "code": "cs"
+    },
+    {
+      "char": "廿",
+      "code": "ak"
+    },
+    {
+      "char": "恭",
+      "code": "cx"
+    },
+    {
+      "char": "极",
+      "code": "mn"
+    },
+    {
+      "char": "止",
+      "code": "ba"
+    },
+    {
+      "char": "止",
+      "code": "la"
+    },
+    {
+      "char": "求",
+      "code": "ad"
+    },
+    {
+      "char": "火",
+      "code": "rb"
+    },
+    {
+      "char": "煎",
+      "code": "hb"
+    },
+    {
+      "char": "牙",
+      "code": "ac"
+    },
+    {
+      "char": "瓜",
+      "code": "vd"
+    },
+    {
+      "char": "瓤",
+      "code": "xg"
+    },
+    {
+      "char": "用",
+      "code": "ol"
+    },
+    {
+      "char": "甩",
+      "code": "kv"
+    },
+    {
+      "char": "甩",
+      "code": "ov"
+    },
+    {
+      "char": "由",
+      "code": "lt"
+    },
+    {
+      "char": "甲",
+      "code": "tl"
+    },
+    {
+      "char": "申",
+      "code": "yl"
+    },
+    {
+      "char": "电",
+      "code": "yv"
+    },
+    {
+      "char": "矛",
+      "code": "sc"
+    },
+    {
+      "char": "示",
+      "code": "ax"
+    },
+    {
+      "char": "西",
+      "code": "wk"
+    },
+    {
+      "char": "近",
+      "code": "zl"
+    }
+  ],
+  "source_files": [
+    {
+      "path": "LICENSE",
+      "blob": "fd083fe2286926065e2d5618457824b963fe93d5",
+      "sha256": "eafb29313b3e9905c467bc769dcb57bce3f3016dda2755873743b8a3cf681fa4"
+    },
+    {
+      "path": "moqi_speller.yaml",
+      "blob": "175181d9265585524299c56468eb8aca79db31d5",
+      "sha256": "01b3562a7a65798fe5e767c0c0ab31ac3bcbefbbb6c6beaa4bd468aa9f71abc9"
+    },
+    {
+      "path": "cn_dicts/8105.dict.yaml",
+      "blob": "380de0fea7bbd12032162bac7af88c4466ba6a4f",
+      "sha256": "2860ea45bc8dac529cc2b373c9a879b50d094ec47b70edf72da6ace00ff864c3"
+    },
+    {
+      "path": "cn_dicts/41448.dict.yaml",
+      "blob": "2924ae135e0965a31d7100d428ec92a0ee957b1f",
+      "sha256": "ba48af27f997f18fe308ebf651af133b1f3e74a06be5d0979bae6910919d6edf"
+    },
+    {
+      "path": "opencc/moqi_chaifen.txt",
+      "blob": "7c74837f208fb560a5465b5cab0d40441558a890",
+      "sha256": "66deab4aaba1285e3c85eb3a364c21bc08db1911b61df8e934f0d006ca7e7923"
+    },
+    {
+      "path": "opencc/moqi_chaifen_all.txt",
+      "blob": "75aa17ca868d623f039ecd980ce1713d640ad1f2",
+      "sha256": "4125e8af33bbc42e4375702b60be6f3fb18603b03009d75e0a0ab15e4d074431"
+    }
+  ],
+  "outputs": {
+    "table.tsv": "6339d6391e4206a719a4cc74a66a733c324e0ffd387187173e3c7c76d69d7475",
+    "decomposition.tsv": "c773828ceea4875328a12704e082040da0b1f55ed84912bd022c0ad9499db953"
+  }
+}

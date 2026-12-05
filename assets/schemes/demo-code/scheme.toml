@@ -1,0 +1,9 @@
+type = "code"
+name = "演示形码（学习用）"
+author = "青墨项目"
+version = "1"
+description = "教学用自定义编码，不是五笔拆字规则；用于理解混输、满码自动上屏和顶字。"
+license = "GPL-3.0-or-later"
+code_length = 4
+auto_commit = true
+top = true

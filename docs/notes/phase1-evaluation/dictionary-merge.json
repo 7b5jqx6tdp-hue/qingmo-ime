@@ -1,0 +1,42 @@
+{
+  "duplicates": "first table wins by (text, canonical reading)",
+  "entries": 1923195,
+  "tables": [
+    {
+      "duplicate_entries": 0,
+      "input_entries": 8757,
+      "retained_entries": 8757,
+      "table": "8105"
+    },
+    {
+      "duplicate_entries": 8503,
+      "input_entries": 46019,
+      "retained_entries": 37516,
+      "table": "41448"
+    },
+    {
+      "duplicate_entries": 0,
+      "input_entries": 543118,
+      "retained_entries": 543118,
+      "table": "base"
+    },
+    {
+      "duplicate_entries": 0,
+      "input_entries": 339186,
+      "retained_entries": 339186,
+      "table": "ext"
+    },
+    {
+      "duplicate_entries": 0,
+      "input_entries": 994045,
+      "retained_entries": 994045,
+      "table": "tencent"
+    },
+    {
+      "duplicate_entries": 317,
+      "input_entries": 890,
+      "retained_entries": 573,
+      "table": "others"
+    }
+  ]
+}

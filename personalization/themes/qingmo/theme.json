@@ -1,0 +1,143 @@
+{
+  "extends": "qingjian",
+  "schema": 1,
+  "meta": {
+    "id": "qingmo",
+    "name": "青墨",
+    "author": "个人主题",
+    "license": "GPL-3.0-or-later"
+  },
+  "variables": {
+    "surface": {
+      "light": "#F8F7F2",
+      "dark": "#18282D"
+    },
+    "accent": {
+      "light": "#CDE6E9",
+      "dark": "#6EB4C8"
+    },
+    "text": {
+      "light": "#233F43",
+      "dark": "#E7F0EC"
+    },
+    "gloss": {
+      "light": "#3E5C62",
+      "dark": "#BDCDD0"
+    },
+    "faint": {
+      "light": "#536A70",
+      "dark": "#A7B9BE"
+    },
+    "fresh": {
+      "light": "#965333",
+      "dark": "#F3BA8C"
+    },
+    "cloud": {
+      "light": "#146778",
+      "dark": "#89D1DE"
+    },
+    "hl_text": {
+      "light": "#173B40",
+      "dark": "#122D33"
+    },
+    "hl_gloss": {
+      "light": "#2C5158",
+      "dark": "#163E48"
+    },
+    "hl_faint": {
+      "light": "#385C64",
+      "dark": "#1C414C"
+    },
+    "hl_fresh": {
+      "light": "#814023",
+      "dark": "#5C2F1D"
+    },
+    "hl_cloud": {
+      "light": "#0D5868",
+      "dark": "#123F4A"
+    }
+  },
+  "text": {
+    "family": [
+      "LXGW WenKai",
+      "system"
+    ],
+    "styles": {
+      "candidate": {
+        "size": 16,
+        "line_height": 19,
+        "weight": "regular"
+      },
+      "annotation": {
+        "size": 12,
+        "line_height": 15,
+        "weight": "regular"
+      },
+      "index": {
+        "size": 11,
+        "line_height": 14,
+        "weight": "regular"
+      }
+    }
+  },
+  "windows": {
+    "vertical": {
+      "children": [
+        {
+          "type": "use",
+          "component": "top_line"
+        },
+        {
+          "type": "frame",
+          "when": "candidates",
+          "table": {
+            "row_height": 27
+          },
+          "align_self": "stretch",
+          "children": [
+            {
+              "type": "repeat",
+              "bind": "candidates",
+              "component": "row"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "when": "page",
+          "direction": "row",
+          "align_self": "stretch",
+          "margin": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "gap": 8,
+          "children": [
+            {
+              "type": "frame",
+              "width": 72,
+              "height": 14,
+              "fill": {
+                "image": "images/ink-landscape.svg"
+              }
+            },
+            {
+              "type": "text",
+              "bind": "page",
+              "font": "index",
+              "color": "@faint",
+              "margin": [
+                0,
+                0,
+                0,
+                "auto"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

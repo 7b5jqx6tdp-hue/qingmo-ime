@@ -1,0 +1,39 @@
+{
+  "date": "2026-10-18",
+  "source_commit": "d8959446d0c8b7cfa5c14ebca8f1eabb6954dc3f",
+  "version": "0.1.0-dev",
+  "repository": "https://github.com/7b5jqx6tdp-hue/qingmo",
+  "repository_private": true,
+  "checks": {
+    "cargo_fmt": "passed",
+    "cargo_clippy_workspace_all_targets": "passed_no_warnings",
+    "workspace_tests": {
+      "passed": 813,
+      "failed": 0,
+      "ignored": 1,
+      "ignored_case": "scorer::latency::batch_latency"
+    },
+    "macos_tests_after_about_page_change": "20_passed",
+    "release_build": "passed",
+    "installed_codesign_verification": "passed",
+    "old_dictionary_and_models_absent_from_bundle": true,
+    "primary_entries": 1923195,
+    "original_active_dictionaries_and_theme_hashes_unchanged": true,
+    "bundled_theme_hashes_match_original": true,
+    "cli_word_evidence": "executed_successfully"
+  },
+  "installed_app": "~/Library/Input Methods/Qingmo.app",
+  "executable_sha256": "54e6441925188e394eff748e87f3f0f5823592453f210c584505bcf59c085dfb",
+  "primary_dictionary_sha256": "1904224864365f1f0088cebeaa09388de987815c75104af094b50288730aec53",
+  "data_directory": "~/Library/Application Support/Qingmo",
+  "runtime_acceptance": {
+    "physical_keyboard_and_ui": "pending_user",
+    "windows_native": "not_performed",
+    "linux_native": "not_performed"
+  },
+  "notes": [
+    "19 untracked duplicate copies with a 2 suffix were byte-identical and moved to ignored local backup; no different copy was removed.",
+    "CLI evaluation is a small manual sample, not a population accuracy claim.",
+    "Original Qingjian application and user learning files were not replaced."
+  ]
+}

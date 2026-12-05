@@ -1,0 +1,52 @@
+{
+  "repository": "https://github.com/gaboolic/rime-shuangpin-fuzhuma",
+  "commit": "c7c6de782c14c27541f7a8ce12be900f1f046f43",
+  "profile": "moqi-core",
+  "scope": "8105, 41448, base, ext, others; excludes GB18030, cell/domain tables, user entries and dedicated short-code tables",
+  "reference_tables": [
+  {
+    "path": "cn_dicts_cell/computer.dict.yaml",
+    "git_blob": "732592de7b7b52870147a57c0b070af7ec322eec",
+    "bytes": 3960,
+    "url": "https://raw.githubusercontent.com/gaboolic/rime-shuangpin-fuzhuma/c7c6de782c14c27541f7a8ce12be900f1f046f43/cn_dicts_cell/computer.dict.yaml"
+  },
+  {
+    "path": "cn_dicts_cell/inputmethod.dict.yaml",
+    "git_blob": "2ed3d8a87642561e24aa9f36ab5b8907723635e7",
+    "bytes": 17969,
+    "url": "https://raw.githubusercontent.com/gaboolic/rime-shuangpin-fuzhuma/c7c6de782c14c27541f7a8ce12be900f1f046f43/cn_dicts_cell/inputmethod.dict.yaml"
+  }
+],
+  "files": [
+    {
+      "path": "cn_dicts/8105.dict.yaml",
+      "git_blob": "380de0fea7bbd12032162bac7af88c4466ba6a4f",
+      "bytes": 324256,
+      "url": "https://raw.githubusercontent.com/gaboolic/rime-shuangpin-fuzhuma/c7c6de782c14c27541f7a8ce12be900f1f046f43/cn_dicts/8105.dict.yaml"
+    },
+    {
+      "path": "cn_dicts/41448.dict.yaml",
+      "git_blob": "2924ae135e0965a31d7100d428ec92a0ee957b1f",
+      "bytes": 1410811,
+      "url": "https://raw.githubusercontent.com/gaboolic/rime-shuangpin-fuzhuma/c7c6de782c14c27541f7a8ce12be900f1f046f43/cn_dicts/41448.dict.yaml"
+    },
+    {
+      "path": "cn_dicts/base.dict.yaml",
+      "git_blob": "abdabe345b60bd253131417872af3efb37f6d841",
+      "bytes": 41233756,
+      "url": "https://raw.githubusercontent.com/gaboolic/rime-shuangpin-fuzhuma/c7c6de782c14c27541f7a8ce12be900f1f046f43/cn_dicts/base.dict.yaml"
+    },
+    {
+      "path": "cn_dicts/ext.dict.yaml",
+      "git_blob": "8b2abca7d0bc74fc68761b22d58487e3050d34fd",
+      "bytes": 34187304,
+      "url": "https://raw.githubusercontent.com/gaboolic/rime-shuangpin-fuzhuma/c7c6de782c14c27541f7a8ce12be900f1f046f43/cn_dicts/ext.dict.yaml"
+    },
+    {
+      "path": "cn_dicts/others.dict.yaml",
+      "git_blob": "0236cca6a57a8ac549161694c4d3426514449af1",
+      "bytes": 235218,
+      "url": "https://raw.githubusercontent.com/gaboolic/rime-shuangpin-fuzhuma/c7c6de782c14c27541f7a8ce12be900f1f046f43/cn_dicts/others.dict.yaml"
+    }
+  ]
+}

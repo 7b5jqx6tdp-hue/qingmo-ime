@@ -1,0 +1,5 @@
+/* Name shown in the input source list and the input method menu */
+CFBundleName = "Qingmo";
+CFBundleDisplayName = "Qingmo";
+/* Input mode display name, keyed by the mode ID in Info.plist */
+"io.github.qingmo.inputmethod.Hans" = "Qingmo";

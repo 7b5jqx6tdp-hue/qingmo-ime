@@ -1,0 +1,8 @@
+type = "aux"
+name = "演示辅码（学习用）"
+author = "青墨项目"
+version = "1"
+description = "教学用：设计=sj，涉及=sy。用于理解先打拼音再用编码筛选。"
+license = "GPL-3.0-or-later"
+[words]
+2 = "AaBa"

@@ -1,0 +1,170 @@
+{
+  "repository": "https://github.com/gaboolic/rime-shuangpin-fuzhuma",
+  "commit": "c7c6de782c14c27541f7a8ce12be900f1f046f43",
+  "scope": "qingmo built-in ziranma; 14 non-conflicting aliases plus 2 separately opt-in primary-preserving equivalences",
+  "rules_sha256": "5a6bcb35a278e744ed35f97d81ee27a2b82a2d8e145cefc1a46e5ad60406fbde",
+  "references": [
+    {
+      "path": "README.md",
+      "blob": "d40da2becaa804e1c762aa952ccad4f94de5c41b",
+      "sha256": "7e55812dbfcda1713d21e9dce69b425977cf806e1ad904aa0074cc35422a9328"
+    },
+    {
+      "path": "moqi_single_xh.schema.yaml",
+      "blob": "b07487804890b96c18051b135421b8093582185b",
+      "sha256": "b5804680bcbc7ecd060fb69ed255b9ab87a12128a3b9b4ffa7e6da619f901a93"
+    },
+    {
+      "path": "md/FAQ.md",
+      "blob": "9f272c3ff84b9cb74ed4e14e6df798406b2cfb61",
+      "sha256": "2f9e99cf4e2a4ce1fa558400f34df7fe740a937a260d0229285cf17935a9b8fc"
+    },
+    {
+      "path": "moqi_speller.yaml",
+      "blob": "175181d9265585524299c56468eb8aca79db31d5",
+      "sha256": "01b3562a7a65798fe5e767c0c0ab31ac3bcbefbbb6c6beaa4bd468aa9f71abc9"
+    },
+    {
+      "path": "md/update-log.md",
+      "blob": "c5e31c62e16dab5d8f1ae0bf3062dfb56cac35dd",
+      "sha256": "df988a1c674ce0c2a996e265202cefb7fbf4f746a17ae3e7e6da74a1551a4177"
+    }
+  ],
+  "implemented_rules": [
+    "README: derive/^([yh])j/$1q/",
+    "moqi_single_xh: derive/^([y])j/$1f/",
+    "moqi_single_xh: derive/^qq/qo/",
+    "moqi_single_xh: derive/^ww/wi/",
+    "moqi_single_xh: derive/^([y])h/$1g/",
+    "moqi_single_xh: derive/^([rgv])c/$1n/",
+    "moqi_single_xh optional: derive/^mn/mv/",
+    "moqi_single_xh optional: derive/^jm/jz/",
+    "moqi_single_xh optional: derive/^([rgv])f/$1m/"
+  ],
+  "alias_count": 14,
+  "xiaohe_to_ziranma_adaptations": [
+    {
+      "pinyin": "yan",
+      "upstream_xiaohe": "yj",
+      "qingmo_ziranma": "yj",
+      "alias": "yf",
+      "upstream_commented": false
+    },
+    {
+      "pinyin": "qiu",
+      "upstream_xiaohe": "qq",
+      "qingmo_ziranma": "qq",
+      "alias": "qo",
+      "upstream_commented": false
+    },
+    {
+      "pinyin": "wei",
+      "upstream_xiaohe": "ww",
+      "qingmo_ziranma": "wz",
+      "alias": "wi",
+      "upstream_commented": false
+    },
+    {
+      "pinyin": "yang",
+      "upstream_xiaohe": "yh",
+      "qingmo_ziranma": "yh",
+      "alias": "yg",
+      "upstream_commented": false
+    },
+    {
+      "pinyin": "rao",
+      "upstream_xiaohe": "rc",
+      "qingmo_ziranma": "rk",
+      "alias": "rn",
+      "upstream_commented": false
+    },
+    {
+      "pinyin": "gao",
+      "upstream_xiaohe": "gc",
+      "qingmo_ziranma": "gk",
+      "alias": "gn",
+      "upstream_commented": false
+    },
+    {
+      "pinyin": "zhao",
+      "upstream_xiaohe": "vc",
+      "qingmo_ziranma": "vk",
+      "alias": "vn",
+      "upstream_commented": false
+    },
+    {
+      "pinyin": "miao",
+      "upstream_xiaohe": "mn",
+      "qingmo_ziranma": "mc",
+      "alias": "mv",
+      "upstream_commented": true
+    },
+    {
+      "pinyin": "jian",
+      "upstream_xiaohe": "jm",
+      "qingmo_ziranma": "jm",
+      "alias": "jz",
+      "upstream_commented": true
+    },
+    {
+      "pinyin": "ren",
+      "upstream_xiaohe": "rf",
+      "qingmo_ziranma": "rf",
+      "alias": "rm",
+      "upstream_commented": true
+    },
+    {
+      "pinyin": "gen",
+      "upstream_xiaohe": "gf",
+      "qingmo_ziranma": "gf",
+      "alias": "gm",
+      "upstream_commented": true
+    },
+    {
+      "pinyin": "zhen",
+      "upstream_xiaohe": "vf",
+      "qingmo_ziranma": "vf",
+      "alias": "vm",
+      "upstream_commented": true
+    }
+  ],
+  "readme_adaptations": [
+    {
+      "pinyin": "yan",
+      "upstream_original": "yj",
+      "qingmo_ziranma": "yj",
+      "alias": "yq"
+    },
+    {
+      "pinyin": "han",
+      "upstream_original": "hj",
+      "qingmo_ziranma": "hj",
+      "alias": "hq"
+    }
+  ],
+  "optional_equivalences": {
+    "file": "ziranma-equivalences.tsv",
+    "count": 2,
+    "output_sha256": "b1a90724ef7580f7f5f3b7443aa5554197f5db7c5a6c98741a7b7eb2cdfac6d0",
+    "config_key": "general.moqi_ambiguous_flykeys",
+    "default": false,
+    "license": "MIT; inherited from the pinned references and retained LICENSE",
+    "rules": [
+      {
+        "alias": "qw",
+        "original": "qx",
+        "primary": "qia",
+        "additional": "qie",
+        "reference": "README.md derive/^qx/qw/"
+      },
+      {
+        "alias": "jv",
+        "original": "jc",
+        "primary": "ju",
+        "additional": "jiao",
+        "reference": "moqi_single_xh.schema.yaml optional derive/^jn/jv/",
+        "adaptation": "Xiaohe jn (jiao) translated to Ziranma jc; preserve primary jv (ju)"
+      }
+    ]
+  }
+}

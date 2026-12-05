@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "source": "https://github.com/iDvel/rime-ice",
+  "snapshot_date": "2026-10-18",
+  "snapshot_sha256": "e44498bceeec0386375e481289f09a6fad08e9dbf4982b0c4c2d0008ad9b597a",
+  "tables": [
+    {
+      "id": "8105",
+      "sha256": "389ac87a8c0cc4625091d6043e8dbe11faba1bb9861c28fdfe994bc8fe4e93c3",
+      "source_sha256": "cd7edd4cc866307771efe473546d253498283391548719b83d5e445a78b56568",
+      "entries": 8757
+    },
+    {
+      "id": "41448",
+      "sha256": "4d672b602a11efc1a9efbd2b7ec583b418c6e6a0fb1559c60153e7244151b433",
+      "source_sha256": "be1ed3a84ecf8f928ba4002d714c14918cdc6afe29adb2c606d949f804658870",
+      "entries": 46019
+    },
+    {
+      "id": "base",
+      "sha256": "f4b6b744740a6a32e0b38493d2a718a62e442a32764c1516622816a88fce5b1f",
+      "source_sha256": "c3e09dcd4fa3a10fccf881836932b4e923c7fd0aee6afdda356e0d7835ae6125",
+      "entries": 543118
+    },
+    {
+      "id": "ext",
+      "sha256": "21a276ef29f07516b4461c9ca9578a3204f40e204ff54c805a65ed86f2859fc2",
+      "source_sha256": "63ee0c0c238e627e2e699702f2ff1264ff22d0e43d69772bd15b1d4b67e1db6b",
+      "entries": 339186
+    },
+    {
+      "id": "tencent",
+      "sha256": "df529ca87f35e0bf212c384eadec304f96ded708ba32ac8a4dceef033c24127f",
+      "source_sha256": "1bdf0aaf3f4ae9fb6caaae55f171f709dd6ad0ec1e4af14ed807d6a6dd0e4c8e",
+      "entries": 994045
+    },
+    {
+      "id": "others",
+      "sha256": "89e450ba56dbbbfce9767bda804f9aa606b8fe04e1f8ddaafed482e627e91fb5",
+      "source_sha256": "4c3dff996fac4b801837372861e71fe9067b5237212a88da9907b1fd9c215193",
+      "entries": 890
+    }
+  ]
+}

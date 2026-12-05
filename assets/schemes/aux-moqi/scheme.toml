@@ -1,0 +1,13 @@
+type = "aux"
+name = "墨奇辅码"
+author = "gaboolic 及原数据作者；青墨格式适配"
+version = "c7c6de7-qingmo2"
+description = "40586 字、40623 条辅码，附 40586 条同字同码拆分提示；词组按青墨规则推导。"
+license = "上游根 MIT；基础字表保留 GPL-3.0 及原来源，详见 SOURCE.md"
+table = "table.tsv"
+decomposition = "decomposition.tsv"
+
+[words]
+2 = "AaBa"
+3 = "AaBaCa"
+4 = "AaBaCaZa"

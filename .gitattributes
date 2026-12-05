@@ -1,0 +1,2 @@
+vendor/candle-core/** linguist-vendored=true whitespace=-blank-at-eol
+vendor/patches/*.patch whitespace=-blank-at-eol

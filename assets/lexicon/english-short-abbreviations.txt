@@ -1,0 +1,31 @@
+# 青墨中文模式的短缩写/单位分类补充；不向英文词库新增词条。
+# 其余 2–3 字母缩写按随包词的全大写或非首字母大写写法识别。
+# 保留 to / in / go 等普通短词的原排序。手工维护，适用本仓库许可证。
+aka
+cc
+cl
+cm
+dl
+dm
+etc
+gb
+hz
+kb
+kg
+km
+kw
+lb
+mb
+mg
+ml
+mm
+ms
+mv
+mw
+nm
+oz
+px
+rpm
+ug
+um
+vs

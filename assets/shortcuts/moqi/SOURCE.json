@@ -1,0 +1,46 @@
+{
+  "repository": "https://github.com/gaboolic/rime-shuangpin-fuzhuma",
+  "commit": "c7c6de782c14c27541f7a8ce12be900f1f046f43",
+  "source": "cn_dicts_common/jian.dict.yaml",
+  "source_git_blob": "4d5d4a577f2c29e3efd3c8830cb4d3325f754abc",
+  "selection": "non-comment TSV rows with exactly three fields; code [a-z], weight 2; output code and word sorted a-z",
+  "count": 26,
+  "output_sha256": "08b191174921f3f742df0fcc217ef7cac3a2ec166a88842404020987a0c37ca5",
+  "license": "MIT",
+  "scope": "single-letter Tab targets; not general dictionary",
+  "super_two": {
+    "source": "custom_phrase/custom_phrase_super_2jian.txt",
+    "source_git_blob": "c0ef7b16b70a86ad13db48334293ebc10bd69df9",
+    "selection": "non-comment two-column rows text + code ending in /; require exactly two lowercase letters; strip trailing /, output code + text sorted a-z",
+    "count": 669,
+    "output_file": "super-two.tsv",
+    "output_sha256": "32527b8d34a647019c1b8ec0993e1ff2596512b7b732ab2af3f3535024ec6abd",
+    "license": "MIT",
+    "scope": "two-letter Tab targets; not general candidates"
+  },
+  "super_three": {
+    "source": "custom_phrase/custom_phrase_super_3jian.txt",
+    "source_git_blob": "17d6ef0cb45e844dcbff1d118ae1c11f5e91d367",
+    "selection": "non-comment two-column rows text + code ending in /; require exactly three lowercase letters; strip trailing /, output code + text sorted a-z; retain all words",
+    "count": 14607,
+    "output_file": "super-three.tsv",
+    "output_sha256": "5488f0e78d9386b7848173aab10071f075fbbdfeabc04ca17e895e0434a226ae",
+    "word_lengths": {
+      "2": 11,
+      "3": 14596
+    },
+    "license": "MIT",
+    "scope": "three-letter Tab targets; not general candidates"
+  },
+  "super_four": {
+    "count": 109510,
+    "output_sha256": "93cf2fa66aa1896e1ab62bf7f4109f752faa0364e0f1cbaf1270462c778444d9",
+    "source_sha256": "68b5cff025c60fec307437244a12e181065c8d7e0a245a8f8ff8117597e331b8",
+    "source_git_blob": "ec9cba806537a21a38e292d0821675ba73637e23",
+    "source": "custom_phrase/custom_phrase_super_4jian_no_conflict.txt",
+    "output_file": "super-four.tsv",
+    "selection": "non-comment text + four lowercase letters; require exactly four characters and unique codes; reverse columns, sort by code; retain all aliases",
+    "license": "MIT",
+    "scope": "four-letter explicit Tab targets; not general candidates"
+  }
+}

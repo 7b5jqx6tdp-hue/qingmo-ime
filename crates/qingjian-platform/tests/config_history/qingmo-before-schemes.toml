@@ -1,0 +1,49 @@
+# 青墨个人交互设置；从白名单导出，不含密钥或学习记录。
+[general]
+learning_language = "en"
+page_size = 9
+page_keys = "[]"
+appearance = "light"
+theme = "qingmo"
+layout = "vertical"
+horizontal_grid = false
+renderer = "qingjian"
+font = "LXGW WenKai"
+candidate_font_size = 0
+annotation_font_size = 0
+animations = true
+preedit = "both"
+english_candidates = true
+traditional = false
+chinese_first = false
+english_in_chinese = true
+emoji = true
+shift_letter = "passthrough"
+english_mode = true
+full_width_punctuation = true
+english_full_width_punctuation = false
+punct_commits = true
+aux_code_key = ";"
+aux_code_show = false
+aux_code_keep_empty = true
+scheme = "ziranma"
+shuangpin_raw_preedit = true
+wubi = ""
+log_level = "info"
+input_log = true
+learning = true
+system_text_replacements = true
+auto_space = false
+
+[dictionaries]
+domains = []
+disabled = []
+
+[model]
+enabled = false
+
+[predict]
+enabled = false
+
+[update]
+check = false
